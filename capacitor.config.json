@@ -1,0 +1,8 @@
+{
+  "appId": "dz.tekhyat.game",
+  "appName": "TEKHYAT",
+  "webDir": "game",
+  "android": {
+    "allowMixedContent": false
+  }
+}
